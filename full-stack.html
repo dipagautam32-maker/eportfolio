@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What is Full Stack Development?</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg site-nav">
+  <div class="container-fluid px-lg-5">
+    <a class="navbar-brand" href="index.html"><span>CET138</span> ePortfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="full-stack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="page-shell">
+  <section class="page-hero">
+    <h1>What is Full Stack Development?</h1>
+    <p class="lead-text">  <p>
+  Full stack development means creating a web application as a complete system, not just making the pages look good. It includes the frontend, which is the part users see and interact with in the browser, such as pages, buttons, forms, menus and layout. This is usually built with HTML, CSS, JavaScript and sometimes frameworks such as Bootstrap.
+</p>
+
+<p>
+  The backend works behind the scenes and controls how the application functions after the user interacts with the frontend. It receives requests, checks data, handles logins, applies logic and connects the website to a database. The database stores information such as users, products, bookings or orders, so the application can save and reuse data later.
+</p>
+
+<p>
+  In a full stack application, these layers need to work together. The frontend collects user actions, the backend processes them, and the database stores or returns information when needed.
+</p>
+.</p>
+  </section>
+
+  <section class="section grid-2">
+    <div class="panel">
+      <h2>Role of a full stack developer</h2>
+      <p>The role of a full stack developer is to work on both the frontend and backend of a web application. They may design the pages users see, create forms and navigation, add styling, and make the website responsive. They also need to understand how user actions on the frontend connect to the server-side part of the application.</p>
+      <p>A full stack developer also works with backend logic, databases, validation, and data flow. For example, they may build a login system, check form inputs, connect the website to a database, and return the correct result to the user. Their role is important because they understand how different parts of a web application connect and can help fix problems across the whole system.</p>
+    </div>
+
+    <div class="panel">
+      <h2>Core layers</h2>
+      <p>
+A full stack web application is usually made of three main layers: the frontend, the backend and the database. Each layer has a different job, but they need to work together for the application to function properly.
+</p>
+
+<p>
+The frontend is the part that users see and interact with in the browser. It includes the page structure, layout, buttons, forms, navigation and visual design. The backend works behind the scenes on the server. It handles requests, checks data, manages logic and decides what response should be sent back to the user.
+</p>
+
+<p>
+The database stores information that the application needs to remember, such as user accounts, products, orders or messages. In many web applications, APIs can also help the frontend and backend communicate. Validation and security are also important because user input needs to be checked and data needs to be protected.
+</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="section-kicker">Architecture</span>
+    <h2>How the layers work together</h2>
+    <p>The diagram below demonstrates how a typical request moves through a full stack application.</p>
+    <div class="flow mt-4">
+      <div class="flow-step"><strong>1. User</strong><p>Clicks, submits or requests data.</p></div>
+      <div class="flow-step"><strong>2. Frontend</strong><p>HTML, CSS and JavaScript collect and display data.</p></div>
+      <div class="flow-step"><strong>3. Backend</strong><p>Server code validates and processes the request.</p></div>
+      <div class="flow-step"><strong>4. Database</strong><p>Data is stored, updated or retrieved.</p></div>
+      <div class="flow-step"><strong>5. Response</strong><p>The result is sent back to the browser.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="section-kicker">Working Demonstration</span>
+    <h2>Simulated full stack login request</h2>
+    <p>This is a static portfolio, so the example below simulates how frontend input could be checked by backend logic and matched against stored database data.</p>
+
+    <div class="demo-card">
+      <div class="row g-3">
+        <div class="col-md-5">
+          <label class="form-label" for="fsUsername">Username</label>
+          <input class="form-control" id="fsUsername" value="student" placeholder="Try: student">
+        </div>
+        <div class="col-md-5">
+          <label class="form-label" for="fsPassword">Password</label>
+          <input class="form-control" id="fsPassword" value="pass123" placeholder="Try: pass123">
+        </div>
+        <div class="col-md-2 d-flex align-items-end">
+          <button class="btn btn-primary w-100" onclick="simulateLogin()">Send</button>
+        </div>
+      </div>
+      <div id="fsResult" class="result-box">Click Send to simulate request → backend validation → database check → response.</div>
+    </div>
+  </section>
+
+  <section class="section grid-3">
+    <div class="topic-card">
+      
+      <h3>Frontend example</h3>
+      <p>A login form, product page, search box, button or menu that users interact with in the browser.</p>
+    </div>
+    <div class="topic-card">
+      
+      <h3>Backend example</h3>
+      <p>Server-side code that checks login details, processes orders, handles rules and sends responses.</p>
+    </div>
+    <div class="topic-card">
+      
+      <h3>Database example</h3>
+      <p>A database table storing users, products, messages, bookings, payments or order history.</p>
+    </div>
+  </section>
+
+  <section class="evidence">
+    <h2>What this example shows</h2>
+    <p>
+This example shows that a full stack application is not only made from the visible website pages. When a user interacts with the frontend, such as clicking a button or submitting a form, the request may be sent to the backend for processing. The backend can then check the data, apply logic, and communicate with a database if information needs to be saved or retrieved.
+</p>
+
+<p>
+It demonstrates how the frontend, backend and database depend on each other. The frontend gives the user a way to interact with the website, the backend controls what happens with the request, and the database stores important information. This helps explain how a complete web application works as one connected system.
+</p>
+      <a class="btn-main" href="html.html">Next: HTML</a>
+      <a class="btn-soft" href="index.html">Back to Home</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer"><p>CET138 Full Stack Development Assignment 1 • Full Stack Development</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

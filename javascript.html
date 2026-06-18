@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg site-nav">
+  <div class="container-fluid px-lg-5">
+    <a class="navbar-brand" href="index.html"><span>CET138</span> ePortfolio</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="full-stack.html">Full Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+        <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+        <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+        <li class="nav-item"><a class="nav-link active" href="javascript.html">JavaScript</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="page-shell">
+  <section class="page-hero">
+  
+    <h1>JavaScript</h1>
+    <p class="lead-text"><p>
+  JavaScript is a programming language used to add behaviour and interaction to web pages. It allows a page to respond when users click buttons, type into forms, submit information, open menus or interact with different elements.
+</p>
+
+<p>
+  JavaScript can work with the DOM, which is the browser’s representation of the web page. Through the DOM, JavaScript can change text, update styles, show messages, validate form inputs and modify page content without reloading the whole page.
+</p>
+
+<p>
+  This makes JavaScript important in modern web development because users expect websites to feel active and responsive. It helps connect user actions with visible changes on the page and supports more dynamic web applications.
+</p>
+  </section>
+
+  <section class="section grid-3">
+    <div class="topic-card">
+  
+      <h3>Events</h3>
+      <p>JavaScript can respond when users click, type, submit forms or interact with the page.</p>
+    </div>
+    <div class="topic-card">
+    
+      <h3>DOM manipulation</h3>
+      <p>The DOM allows JavaScript to read and change HTML elements after the page has loaded.</p>
+    </div>
+    <div class="topic-card">
+  
+      <h3>Validation</h3>
+      <p>JavaScript can check user input before data is sent to a backend server.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <span class="section-kicker">Working Demonstration </span>
+    <h2>Counter using events and DOM update</h2>
+    <p>This example uses button click events to update a number on the page.</p>
+    <div class="demo-card">
+      <h3>Interactive Counter</h3>
+      <div id="counterValue" class="counter-display">0</div>
+      <div class="actions">
+        <button class="btn btn-primary" onclick="increaseCounter()">Increase</button>
+        <button class="btn btn-outline-secondary" onclick="resetCounter()">Reset</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Form validation</h2>
+    <p>This example checks whether the user has entered a name and email before displaying a success message.</p>
+    <div class="demo-card">
+      <form onsubmit="validateJsForm(event)">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label" for="jsName">Name</label>
+            <input class="form-control" id="jsName" placeholder="Enter name">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label" for="jsEmail">Email</label>
+            <input class="form-control" id="jsEmail" placeholder="Enter email">
+          </div>
+          <div class="col-12">
+            <button class="btn btn-primary" type="submit">Validate form</button>
+          </div>
+        </div>
+      </form>
+      <div id="jsValidationResult" class="result-box">Submit the form to test validation.</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Dynamic task list</h2>
+    <p>This example shows how JavaScript can create new HTML elements dynamically.</p>
+    <div class="demo-card">
+      <div class="row g-3">
+        <div class="col-md-9">
+          <label class="form-label" for="taskInput">Task</label>
+          <input class="form-control" id="taskInput" placeholder="Example: Review HTML section">
+        </div>
+        <div class="col-md-3 d-flex align-items-end">
+          <button class="btn btn-primary w-100" onclick="addTask()">Add task</button>
+        </div>
+      </div>
+      <ul id="taskList" class="todo-list"></ul>
+    </div>
+  </section>
+
+  <section class="section grid-2">
+    <div class="panel">
+      <h2>Example JavaScript code</h2>
+      <pre class="code-block"><code>function increaseCounter() {
+  count = count + 1;
+  document.getElementById("counterValue").textContent = count;
+}</code></pre>
+    </div>
+    <div class="panel">
+      <h2>What this demonstrates</h2>
+      <p>The code demonstrates variables, functions, events and DOM manipulation. When the button is clicked, the function runs, the variable changes, and the page content updates without reloading.</p>
+    </div>
+  </section>
+
+  <section class="evidence">
+    <h2>How JavaScript makes the page interactive</h2>
+    <p>
+  This JavaScript section shows how a web page can respond to user actions instead of staying static. The examples use events such as button clicks and form input to trigger changes on the page.
+</p>
+
+<p>
+  The demonstration also shows how JavaScript can work with the DOM. It can update text, show messages, check whether a form field is empty, and give feedback to the user without reloading the whole page.
+</p>
+
+<p>
+  From this section, I understand that JavaScript is useful because it adds behaviour to a website. It helps make the page feel more active, responsive and user-friendly.
+</p>
+    <div class="actions"><a class="btn-main" href="index.html">Back to Home</a><a class="btn-soft" href="bootstrap.html">Back: Bootstrap</a></div>
+  </section>
+</main>
+
+<footer class="site-footer"><p>CET138 Full Stack Development Assignment 1 • JavaScript</p></footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
